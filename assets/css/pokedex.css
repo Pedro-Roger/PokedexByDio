@@ -1,0 +1,72 @@
+
+.pokemon.normal, .type.normal {
+    background-color: #a6a48d;
+}
+
+.pokemon.fire, .type.fire {
+    background-color: #f57d31;
+}
+
+.pokemon.water, .type.water {
+    background-color: #6493eb;
+}
+
+.pokemon.grass, .type.grass {
+    background-color: #74cb48;
+}
+
+.pokemon.electric, .type.electric {
+    background-color: #f9cf30;
+}
+
+.pokemon.ice, .type.ice {
+    background-color: #9ad6df;
+}
+
+.pokemon.fighting, .type.fighting {
+    background-color: #c12239;
+}
+
+.pokemon.poison, .type.poison {
+    background-color: #a43e9e;
+}
+
+.pokemon.ground, .type.ground {
+    background-color: #dec16b;
+}
+
+.pokemon.flying, .type.flying {
+    background-color: #a891ec;
+}
+
+.pokemon.psychic, .type.psychic {
+    background-color: #fb5584;
+}
+
+.pokemon.bug, .type.bug {
+    background-color: #a7b723;
+}
+
+.pokemon.rock, .type.rock {
+    background-color: #b69e31;
+}
+
+.pokemon.ghost, .type.ghost {
+    background-color: #70559b;
+}
+
+.pokemon.dragon, .type.dragon {
+    background-color: #7037ff;
+}
+
+.pokemon.steel, .type.steel {
+    background-color: #b7b9d0;
+}
+
+.pokemon.fairy, .type.fairy {
+    background-color: #e69eac;
+}
+
+.pokemon .type {
+    filter: brightness(1.1);
+}

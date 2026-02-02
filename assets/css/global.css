@@ -1,0 +1,112 @@
+*{
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.content {
+    padding: 1rem;
+}
+
+@media screen and (min-width: 768px) {
+    .content {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+}
+.pokemons {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+@media screen and (min-width: 380px) {
+    .pokemons {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media screen and (min-width: 576px) {
+    .pokemons {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .pokemons {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
+.pokemon {
+    background-color: #49D0B0;
+    margin: .5rem 0;
+    padding: 1rem 1rem;
+    border-radius: 1rem;
+    text-transform: capitalize;
+    display: flex ;
+    flex-direction: column;
+    
+}
+.pokemon .name {
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: bold;  
+    margin: .25rem;
+}
+.pokemon .detail {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+   
+}
+
+.pokemon .number {
+    color: #236858;
+    text-align: right;
+    font-size: 0.875rem;
+}
+
+.pokemon .types {
+    padding: 0;
+    list-style: none;
+    margin: 0;
+    display: flex;
+    flex-direction:column;
+    gap: .5rem;
+}
+
+.pokemon .type {
+    background-color: #61e1ca;
+    color: #fff;
+    border-radius: 1rem;
+    font-size: .625rem;
+    padding: .25rem .5rem;
+}
+.pokemon .detail img {
+    display: flex;
+    align-self: flex-end;
+    max-width: 100%;
+    height: 80px;
+}
+
+.pagination {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+.pagination button {
+    padding: .25rem .5rem;
+    margin: .25rem 0;
+    font-size: .625rem;
+    color: #fff;
+    background-color: #6c79db;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+}
